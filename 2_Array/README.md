@@ -182,7 +182,7 @@ Write a program that determines the presence or absence of an element in an arra
 
 [EX 30](code/30__Binary-Searcher.cpp)
 
-## Matrix
+# Matrix
 
 ### Exercise 31
 
