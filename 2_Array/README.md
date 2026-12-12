@@ -181,3 +181,9 @@ Write a program that sorts an unsorted array using the bubble sort method.
 Write a program that determines the presence or absence of an element in an array using the binary search method.
 
 [EX 30](code/30__Binary-Searcher.cpp)
+
+### Exercise 31
+
+Write a program that reads two matrices and prints their sum.
+
+[EX 30](code/31__Matrix-Adder.cpp)
