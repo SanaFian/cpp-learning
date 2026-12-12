@@ -182,6 +182,8 @@ Write a program that determines the presence or absence of an element in an arra
 
 [EX 30](code/30__Binary-Searcher.cpp)
 
+## Matrix
+
 ### Exercise 31
 
 Write a program that reads two matrices and prints their sum.
